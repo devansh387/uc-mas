@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UC MAS – Mental Math & Brain Development for Kids</title>
+  <meta name="description" content="UC MAS helps children aged 4–13 develop incredible mental math speed, sharper memory, and real confidence — through the world-proven abacus method." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+          <rect width="34" height="34" rx="10" fill="#E53935"/>
+          <circle cx="11" cy="11" r="3.5" fill="#FFD600"/>
+          <circle cx="23" cy="11" r="3.5" fill="#FFD600"/>
+          <circle cx="11" cy="23" r="3.5" fill="white"/>
+          <circle cx="23" cy="23" r="3.5" fill="white"/>
+          <line x1="8" y1="17" x2="26" y2="17" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>UC <strong>MAS</strong></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#features">Why UC MAS</a></li>
+        <li><a href="#method">The Method</a></li>
+        <li><a href="#courses">Programs</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta"><a href="#join">Book Free Class</a></li>
+      </ul>
+      <button class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-parallax-bg" id="heroBg"></div>
+    <div class="hero-content-wrap">
+      <div class="hero-left reveal-left">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          Since 1999 · 56 Countries · 10L+ Children
+        </div>
+        <h1 class="hero-h1">
+          Your child's brain<br/>
+          is <em class="highlight-word">more powerful</em><br/>
+          than you think.
+        </h1>
+        <p class="hero-body">
+          Most kids are taught <em>what</em> to learn. UC MAS teaches them <em>how</em> to think — faster, sharper, and with way more confidence than a calculator can offer.
+        </p>
+        <div class="hero-ctas">
+          <a href="#join" class="cta-red" id="heroEnroll">Enroll Now — Free First Class</a>
+          <a href="#method" class="cta-ghost">See how it works ↓</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item">
+            <span class="proof-num" data-target="10">0</span><span class="proof-unit">L+</span>
+            <span class="proof-desc">Students trained</span>
+          </div>
+          <div class="proof-sep"></div>
+          <div class="proof-item">
+            <span class="proof-num" data-target="56">0</span><span class="proof-unit">+</span>
+            <span class="proof-desc">Countries</span>
+          </div>
+          <div class="proof-sep"></div>
+          <div class="proof-item">
+            <span class="proof-num" data-target="25">0</span><span class="proof-unit">yrs</span>
+            <span class="proof-desc">Of excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right reveal-right">
+        <div class="hero-img-block">
+          <img src="images/hero_children.png" alt="Children learning mental math with UC MAS" class="hero-photo" id="heroPhoto" />
+          <div class="hero-chip chip-top">
+            <span class="chip-icon">🧠</span>
+            <div><b>Both hemispheres active</b><br/><small>Left + Right brain</small></div>
+          </div>
+          <div class="hero-chip chip-bottom">
+            <span class="chip-icon">⚡</span>
+            <div><b>10× Calculator speed</b><br/><small>Average UC MAS student</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee strip -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <span>Brain Development</span><span class="sep">✦</span>
+        <span>Mental Arithmetic</span><span class="sep">✦</span>
+        <span>Memory Training</span><span class="sep">✦</span>
+        <span>Faster Calculations</span><span class="sep">✦</span>
+        <span>Improved Focus</span><span class="sep">✦</span>
+        <span>Child Confidence</span><span class="sep">✦</span>
+        <span>Abacus Mastery</span><span class="sep">✦</span>
+        <span>World Championship</span><span class="sep">✦</span>
+        <span>Brain Development</span><span class="sep">✦</span>
+        <span>Mental Arithmetic</span><span class="sep">✦</span>
+        <span>Memory Training</span><span class="sep">✦</span>
+        <span>Faster Calculations</span><span class="sep">✦</span>
+        <span>Improved Focus</span><span class="sep">✦</span>
+        <span>Child Confidence</span><span class="sep">✦</span>
+        <span>Abacus Mastery</span><span class="sep">✦</span>
+        <span>World Championship</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES — ASYMMETRIC LAYOUT ===== -->
+  <section class="features-section" id="features">
+    <div class="features-intro reveal-up">
+      <p class="section-label">Why families choose UC MAS</p>
+      <h2 class="section-h2">It's not just math.<br/>It's how brains grow.</h2>
+    </div>
+
+    <div class="features-bento">
+      <!-- Big card left -->
+      <div class="bento-card bento-large reveal-up" style="--delay:0s">
+        <div class="bento-icon-big">🧠</div>
+        <h3>Whole-brain development</h3>
+        <p>Most schools only train the left brain — logic and language. UC MAS activates the <strong>right hemisphere</strong> too, through visualization and spatial memory. The result? Kids who think differently, learn faster, and remember more.</p>
+        <div class="bento-stat">
+          <span>3×</span> better memory retention reported by parents after 6 months
+        </div>
+      </div>
+
+      <!-- Stack of 2 small cards right -->
+      <div class="bento-stack">
+        <div class="bento-card bento-small bento-yellow reveal-up" style="--delay:0.1s">
+          <span class="bento-emoji">⚡</span>
+          <h3>Faster than a calculator</h3>
+          <p>Our students regularly solve 5-digit calculations in under 2 seconds — in their heads, with zero tools.</p>
+        </div>
+        <div class="bento-card bento-small reveal-up" style="--delay:0.2s">
+          <span class="bento-emoji">🎯</span>
+          <h3>Attention that actually lasts</h3>
+          <p>Daily abacus practice trains concentration like a muscle. Parents notice it in homework, sports, and everything else.</p>
+        </div>
+      </div>
+
+      <!-- Full-width bottom row -->
+      <div class="bento-card bento-wide bento-dark reveal-up" style="--delay:0.3s">
+        <div class="bento-wide-text">
+          <h3>Confidence you can see</h3>
+          <p>There's a specific kind of confidence that comes from knowing you're the fastest in the room. UC MAS kids carry that energy everywhere — in class, on stage, at home.</p>
+        </div>
+        <div class="bento-wide-visual">
+          <div class="confidence-bar-group">
+            <div class="cbar-label">Math confidence</div>
+            <div class="cbar"><div class="cbar-fill" style="--w:92%">92%</div></div>
+            <div class="cbar-label">Focus in class</div>
+            <div class="cbar"><div class="cbar-fill" style="--w:87%">87%</div></div>
+            <div class="cbar-label">Overall school performance</div>
+            <div class="cbar"><div class="cbar-fill" style="--w:78%">78%</div></div>
+            <p class="cbar-note">Based on parent surveys (n=4,200)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METHOD — ZIGZAG ===== -->
+  <section class="method-section" id="method">
+    <div class="method-header reveal-up">
+      <p class="section-label light">The UC MAS way</p>
+      <h2 class="section-h2 light">From abacus in hand<br/>to lightning in the mind</h2>
+    </div>
+
+    <div class="method-steps">
+      <div class="method-step reveal-left">
+        <div class="mstep-number">01</div>
+        <div class="mstep-body">
+          <div class="mstep-icon">🧮</div>
+          <h3>They touch it first</h3>
+          <p>We start with the physical abacus — not a screen, not a worksheet. Children manipulate real beads, building a deep physical sense of numbers that sticks forever.</p>
+          <div class="mstep-tag">Tactile learning foundation</div>
+        </div>
+        <div class="mstep-visual">
+          <div class="mstep-number-bg">01</div>
+        </div>
+      </div>
+
+      <div class="method-step reverse reveal-right">
+        <div class="mstep-number">02</div>
+        <div class="mstep-body">
+          <div class="mstep-icon">👁️</div>
+          <h3>They see it in their mind</h3>
+          <p>This is where UC MAS diverges from everything else. Students learn to project a mental image of the abacus — a photographic picture they can manipulate just by moving their fingers in the air.</p>
+          <div class="mstep-tag">The UC MAS breakthrough</div>
+        </div>
+        <div class="mstep-visual">
+          <div class="mstep-number-bg">02</div>
+        </div>
+      </div>
+
+      <div class="method-step reveal-left">
+        <div class="mstep-number">03</div>
+        <div class="mstep-body">
+          <div class="mstep-icon">🤙</div>
+          <h3>Fingers move, answers appear</h3>
+          <p>With the mental abacus locked in, students compute entirely in their imagination — flicking invisible beads. The answers come automatically, without conscious effort. It sounds impossible. It isn't.</p>
+          <div class="mstep-tag">Mental calculation in action</div>
+        </div>
+        <div class="mstep-visual">
+          <div class="mstep-number-bg">03</div>
+        </div>
+      </div>
+
+      <div class="method-step reverse reveal-right">
+        <div class="mstep-number">04</div>
+        <div class="mstep-body">
+          <div class="mstep-icon">🏆</div>
+          <h3>A different kind of smart</h3>
+          <p>Mastery isn't just about math anymore. Students emerge with stronger memory, better concentration, more persistence — skills that transfer to science, language, music, and life.</p>
+          <div class="mstep-tag">Whole-life transformation</div>
+        </div>
+        <div class="mstep-visual">
+          <div class="mstep-number-bg">04</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MATH DEMO ===== -->
+  <section class="demo-section" id="demo">
+    <div class="demo-inner">
+      <div class="demo-left reveal-up">
+        <p class="section-label">Try it yourself</p>
+        <h2 class="section-h2">Can <em>you</em> keep up?</h2>
+        <p class="demo-body">UC MAS students solve these in under 2 seconds — mentally. Give it a shot. See how it feels before your child makes it look effortless.</p>
+        <div class="demo-game">
+          <div class="game-question">
+            <div class="game-q-label">Solve this:</div>
+            <div class="game-eq" id="gameEq">
+              <span id="gNum1" class="gn">—</span>
+              <span id="gOp" class="go">+</span>
+              <span id="gNum2" class="gn">—</span>
+              <span class="ge">=</span>
+              <span class="gq">?</span>
+            </div>
+            <div class="game-timer-bar"><div class="game-timer-fill" id="gTimerFill"></div></div>
+            <p class="game-timer-txt" id="gTimerTxt">Hit Start when you're ready</p>
+          </div>
+          <div class="game-controls">
+            <input type="number" id="gInput" class="game-input" placeholder="Your answer…" />
+            <div class="game-btns">
+              <button class="cta-red" id="gStartBtn" onclick="gameSt()">🚀 Start</button>
+              <button class="cta-check" id="gCheckBtn" onclick="gameCheck()" style="display:none">✓ Submit</button>
+            </div>
+            <div class="game-feedback" id="gFeedback"></div>
+            <div class="game-scores">
+              <div class="gscore"><span id="gScore">0</span><label>Score</label></div>
+              <div class="gscore"><span id="gLevel">1</span><label>Level</label></div>
+              <div class="gscore"><span id="gStreak">0</span><label>🔥 Streak</label></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="demo-right reveal-right">
+        <div class="video-block">
+          <img src="images/brain_math.png" alt="UC MAS mental math brain illustration" class="vid-thumb" />
+          <div class="vid-overlay">
+            <button class="vid-play-btn" onclick="openModal()" aria-label="Play UC MAS video">
+              <svg width="26" height="26" viewBox="0 0 26 26"><path d="M7 5L21 13L7 21V5Z" fill="white"/></svg>
+            </button>
+          </div>
+          <div class="vid-caption">Watch a 9-year-old solve 30 numbers in 1.5 seconds →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO MODAL ===== -->
+  <div class="v-modal" id="vModal" onclick="closeModal()">
+    <div class="v-modal-box" onclick="e=>e.stopPropagation()">
+      <button class="v-close" onclick="closeModal()">✕</button>
+      <div class="v-frame">
+        <div style="display:flex;align-items:center;justify-content:center;height:100%;flex-direction:column;color:#ccc;padding:40px;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:16px">🎬</div>
+          <h3 style="color:white;margin-bottom:8px">UC MAS in action</h3>
+          <p style="margin-bottom:20px;font-size:0.9rem">See our students perform incredible mental calculations live on stage.</p>
+          <a href="https://www.youtube.com/results?search_query=ucmas+mental+math+competition" target="_blank" class="cta-red" style="font-size:0.9rem">Watch on YouTube ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COURSES ===== -->
+  <section class="courses-section" id="courses">
+    <div class="courses-header reveal-up">
+      <p class="section-label">Who it's for</p>
+      <h2 class="section-h2">Every child starts somewhere.<br/>Every child gets somewhere amazing.</h2>
+    </div>
+
+    <div class="courses-row">
+      <div class="course-card reveal-up" style="--delay:0s" id="c1">
+        <div class="cc-top cc-top-green">
+          <span class="cc-age">Age 4–7</span>
+          <div class="cc-emoji">🌱</div>
+        </div>
+        <div class="cc-body">
+          <p class="cc-level">Foundation</p>
+          <h3>Little Learners</h3>
+          <p class="cc-desc">The perfect start. Children build number sense through fun, hands-on abacus play — zero pressure, all discovery.</p>
+          <ul class="cc-list">
+            <li>Number recognition & basic counting</li>
+            <li>Hand-eye coordination games</li>
+            <li>Introduction to beads & place value</li>
+            <li>Builds patience and listening skills</li>
+          </ul>
+          <div class="cc-duration">8 levels · ~2 years</div>
+        </div>
+        <a href="#join" class="cc-btn">Enroll your child →</a>
+      </div>
+
+      <div class="course-card course-featured reveal-up" style="--delay:0.1s" id="c2">
+        <div class="cc-popular">Most popular ⭐</div>
+        <div class="cc-top cc-top-red">
+          <span class="cc-age">Age 7–10</span>
+          <div class="cc-emoji">🚀</div>
+        </div>
+        <div class="cc-body">
+          <p class="cc-level">Intermediate</p>
+          <h3>Speed Builders</h3>
+          <p class="cc-desc">This is where it gets exciting. Students drop the physical abacus and start computing entirely in their heads — at speeds that shock their teachers.</p>
+          <ul class="cc-list">
+            <li>Multi-digit mental arithmetic</li>
+            <li>Full visualization training</li>
+            <li>Speed & accuracy drills</li>
+            <li>State & national competition prep</li>
+          </ul>
+          <div class="cc-duration">8 levels · ~2 years</div>
+        </div>
+        <a href="#join" class="cc-btn cc-btn-primary">Enroll your child →</a>
+      </div>
+
+      <div class="course-card reveal-up" style="--delay:0.2s" id="c3">
+        <div class="cc-top cc-top-purple">
+          <span class="cc-age">Age 10–13</span>
+          <div class="cc-emoji">🎓</div>
+        </div>
+        <div class="cc-body">
+          <p class="cc-level">Advanced</p>
+          <h3>Champions</h3>
+          <p class="cc-desc">Elite-level training for children who want to compete globally. This is where records are broken and legends are made.</p>
+          <ul class="cc-list">
+            <li>World championship-level training</li>
+            <li>Complex multi-digit operations</li>
+            <li>IQ & EQ enhancement techniques</li>
+            <li>International competition certification</li>
+          </ul>
+          <div class="cc-duration">6 levels · ~1.5 years</div>
+        </div>
+        <a href="#join" class="cc-btn">Enroll your child →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS — MIXED LAYOUT ===== -->
+  <section class="stories-section" id="stories">
+    <div class="stories-header reveal-up">
+      <p class="section-label">From the families</p>
+      <h2 class="section-h2">Real kids.<br/>Real results.</h2>
+      <p class="stories-sub">We didn't write these. Their parents and children did.</p>
+    </div>
+
+    <div class="stories-grid">
+      <!-- Big featured quote -->
+      <div class="story-card story-big reveal-up" style="--delay:0s">
+        <div class="story-quote-mark">"</div>
+        <p class="story-text">I sat in on my daughter's class the day she solved 20 additions — 5-digit numbers — in under 6 seconds. All in her head. I actually cried. I didn't think that was humanly possible for a 9-year-old. Whatever they're doing at UC MAS, it works.</p>
+        <div class="story-author">
+          <img src="images/parent_testimonial.png" alt="Priya Sharma" />
+          <div>
+            <strong>Priya Sharma</strong>
+            <span>Mom of Ananya, 9 — enrolled 18 months</span>
+          </div>
+        </div>
+        <div class="story-stars">★★★★★</div>
+      </div>
+
+      <!-- Smaller stacked cards -->
+      <div class="story-stack">
+        <div class="story-card story-sm reveal-up" style="--delay:0.1s">
+          <div class="story-stars">★★★★★</div>
+          <p class="story-text">"My son used to hate math. Now he races his calculator and wins. His teacher asked us what private tutor we hired."</p>
+          <div class="story-author">
+            <img src="images/student_testimonial_2.png" alt="Rajesh Verma" />
+            <div><strong>Rajesh Verma</strong><span>Dad of Ravi, 8</span></div>
+          </div>
+        </div>
+        <div class="story-card story-sm story-yellow reveal-up" style="--delay:0.2s">
+          <div class="story-stars">★★★★★</div>
+          <p class="story-text">"I scored full marks in math on my board exam. My secret? I just close my eyes and see the abacus. It never fails."</p>
+          <div class="story-author">
+            <img src="images/student_testimonial_1.png" alt="Diya Patel" />
+            <div><strong>Diya Patel</strong><span>UC MAS student, 13</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal wide card -->
+      <div class="story-card story-wide reveal-up" style="--delay:0.3s">
+        <img src="images/student_testimonial_2.png" alt="Arjun student" class="story-wide-img" />
+        <div class="story-wide-text">
+          <div class="story-stars">★★★★★</div>
+          <p class="story-text">"Teachers stopped calling on me when they realized I already had the answer before they finished asking the question. UC MAS is basically a cheat code for school."</p>
+          <div class="story-author-inline">
+            <strong>Arjun R., 11</strong> · UC MAS student for 2 years
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling mini-reviews -->
+    <div class="mini-reviews-wrap reveal-up">
+      <div class="mini-reviews-track" id="miniReviews">
+        <div class="mini-review">⭐ "Focus improved dramatically" — <em>Meena K.</em></div>
+        <div class="mini-review">⭐ "She started helping ME with math" — <em>Vikram D.</em></div>
+        <div class="mini-review">⭐ "Won the state competition in year 2" — <em>Sunita R.</em></div>
+        <div class="mini-review">⭐ "His teacher called us, very surprised" — <em>Arun P.</em></div>
+        <div class="mini-review">⭐ "Best investment for a child's brain" — <em>Neha G.</em></div>
+        <div class="mini-review">⭐ "Focus improved dramatically" — <em>Meena K.</em></div>
+        <div class="mini-review">⭐ "She started helping ME with math" — <em>Vikram D.</em></div>
+        <div class="mini-review">⭐ "Won the state competition in year 2" — <em>Sunita R.</em></div>
+        <div class="mini-review">⭐ "His teacher called us, very surprised" — <em>Arun P.</em></div>
+        <div class="mini-review">⭐ "Best investment for a child's brain" — <em>Neha G.</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="join">
+    <div class="cta-inner">
+      <div class="cta-text reveal-up">
+        <span class="cta-eyebrow">Limited seats per batch</span>
+        <h2 class="cta-h2">
+          Give your child<br/>
+          <span class="cta-highlight">the edge they deserve</span>
+        </h2>
+        <p>The first class is completely free. No commitment, no pressure. Just bring your child and let us show you what they're capable of.</p>
+        <div class="cta-btns">
+          <a href="tel:+919999999999" class="cta-red cta-big">Book a free class today</a>
+          <a href="https://wa.me/919999999999" target="_blank" class="cta-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp us
+          </a>
+        </div>
+      </div>
+      <div class="cta-image reveal-right">
+        <img src="images/brain_math.png" alt="Brain development illustration" />
+        <div class="cta-float-badge">
+          <div class="cfb-icon">🎯</div>
+          <div>
+            <b>Age 4 to 13</b>
+            <span>Any level, any pace</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="36" height="36" viewBox="0 0 34 34" fill="none">
+            <rect width="34" height="34" rx="10" fill="#E53935"/>
+            <circle cx="11" cy="11" r="3.5" fill="#FFD600"/>
+            <circle cx="23" cy="11" r="3.5" fill="#FFD600"/>
+            <circle cx="11" cy="23" r="3.5" fill="white"/>
+            <circle cx="23" cy="23" r="3.5" fill="white"/>
+            <line x1="8" y1="17" x2="26" y2="17" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>UC <strong>MAS</strong></span>
+        </div>
+        <p>Teaching children to think faster, focus sharper, and believe in themselves — since 1999.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook" class="fsoc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="fsoc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="fsoc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          </a>
+          <a href="https://wa.me/919999999999" aria-label="WhatsApp" class="fsoc fsoc-wa">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#features">Why UC MAS</a></li>
+          <li><a href="#method">The Method</a></li>
+          <li><a href="#courses">Programs</a></li>
+          <li><a href="#stories">Success Stories</a></li>
+          <li><a href="#join">Book Free Class</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#courses">Foundation (Age 4–7)</a></li>
+          <li><a href="#courses">Intermediate (Age 7–10)</a></li>
+          <li><a href="#courses">Advanced (Age 10–13)</a></li>
+          <li><a href="#">Summer Intensive</a></li>
+          <li><a href="#">World Championship</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Get in touch</h4>
+        <div class="fc-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.86 15.7a19.79 19.79 0 01-3.07-8.67 2 2 0 012-2.18H7a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 12a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>+91 99999 99999</span>
+        </div>
+        <div class="fc-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>info@ucmas.in</span>
+        </div>
+        <div class="fc-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Centers across India</span>
+        </div>
+        <a href="#join" class="cta-red" style="margin-top:16px;display:inline-block;font-size:0.88rem;padding:10px 20px">Book Free Class</a>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <p>© 2026 UC MAS India. All rights reserved.</p>
+      <div class="fb-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Franchise</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp float -->
+  <a href="https://wa.me/919999999999" target="_blank" class="wa-float" id="waFloat" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Chat</span>
+  </a>
+
+  <!-- Scroll to top -->
+  <button class="scroll-up" id="scrollUp" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
